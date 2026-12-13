@@ -52,3 +52,31 @@ Git operations were successfully performed.
 
 
 
+
+
+\## Feature Update
+
+
+
+This content was added using a separate Git branch.
+
+
+
+Experiment 1 – Git Essentials
+
+
+
+Branch Name: feature-update
+
+
+
+24CS2019 | DEVOPS LABORATORY
+
+
+
+Purpose: To demonstrate Git branching.
+
+
+
+
+
