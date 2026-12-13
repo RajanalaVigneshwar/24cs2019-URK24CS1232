@@ -20,7 +20,7 @@ To perform basic Git operations.
 
 \## Student Details
 
-Name: Rajanala Vigneshwara Readdy
+Name: Rajanala Vigneshwara Reddy
 
 Register Number: 24CSURK1232
 
